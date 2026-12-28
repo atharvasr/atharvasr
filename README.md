@@ -19,7 +19,8 @@
 - Building strong foundations in C, C++, Python, DSA and systems programming through LeetCode and practical projects
 - Core organizing team member for my college's founding-batch hackathon
 - Participating in Google for Developers' PromptWars Virtual: AI-assisted development, web apps, coding agents and deployment
-- Long-term goals: 9+ CGPA, internships, GATE and MEXT (Japan)
+- Long-term goals: internships, GATE
+  
 
 ### Stack
 
