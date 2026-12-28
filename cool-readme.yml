@@ -1,4 +1,5 @@
-show: [about, languages, summary, contributions]
+
+show: [summary, languages, contributions, streaks]
 
 look:
   style: classic
