@@ -1,1 +1,8 @@
+show: [about, languages, summary, contributions]
 
+look:
+  style: classic
+  color: github
+  animations: true
+  background: none
+  border: false
