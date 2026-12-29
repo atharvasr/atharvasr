@@ -11,7 +11,7 @@
   <a href="YOUR-SPOTIFY-URL">Spotify</a>
 </p>
 </td>
-<td width="36%" valign="middle" align="center">
+<td width="36%" valign="middlealign="center">
 <img src="https://avatars.githubusercontent.com/u/185954832?u=65ecc76d3c68afd503ec3ea0153f0e4d6dba4503&amp;v=4" width="180" alt="Atharva's GitHub avatar" />
 </td>
 </tr>
