@@ -54,4 +54,4 @@
 
 <hr />
 
-<p align="center"><sub>Profile template by <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Profile template 
