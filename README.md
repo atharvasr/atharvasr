@@ -53,5 +53,3 @@
 </picture>
 
 <hr />
-
-<p align="center"><sub>Profile template 
