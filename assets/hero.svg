@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <rect width="900" height="520" rx="10" fill="#17111f"/>
+  <circle cx="590" cy="250" r="165" fill="#d9533b"/>
+  <path stroke="#17111f" stroke-width="6" d="M400 280H780M400 305H780M400 330H780M400 355H780M400 380H780"/>
+  <path fill="#1f1b28" d="M0 430L170 290L260 370L390 250L560 430ZM430 430L690 280L900 400V430Z"/>
+  <path fill="#0d0d11" d="M0 430V380H50V400H100V370H160V395H230V375H300V405H380V385H440V340H500V320H540V390H600V345H670V360H750V325H820V370H900V430Z"/>
+  <path stroke="#5eead4" stroke-width="5" stroke-dasharray="6 22" d="M12 400H430M450 372H890M460 402H880"/>
+  <path fill="#ff5c8a" d="M655 250Q755 270 855 250L849 272Q755 288 661 272ZM680 294H830V305H680ZM694 270H710V430H694ZM800 270H816V430H800Z"/>
+  <rect y="430" width="900" height="90" fill="#141416"/>
+  <path stroke="#5eead4" stroke-width="3" d="M0 431H900"/>
+  <path stroke="#ff5c8a" stroke-width="2" stroke-dasharray="50 18 20 30" opacity=".6" d="M450 450H860M500 468H820M470 488H850"/>
+  <g font-family="Georgia,serif" fill="#e8e0d1">
+    <text x="52" y="90" font-size="30" letter-spacing="10" fill="#ff5c8a">アタルヴァ</text>
+    <text x="46" y="188" font-size="100">Atharva</text>
+    <rect x="826" y="32" width="44" height="44" rx="4" fill="#d9533b"/>
+    <text x="834" y="64" font-size="28">学</text>
+  </g>
+  <g font-family="monospace" fill="#e8e0d1">
+    <text x="52" y="232" font-size="24" fill="#5eead4">B.Tech CSE · year one</text>
+    <text x="52" y="268" font-size="20">dsa / systems / software</text>
+    <text x="52" y="484" font-size="18" fill="#8a7a66">learn slowly. debug with evidence.</text>
+  </g>
+</svg>

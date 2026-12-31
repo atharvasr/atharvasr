@@ -1,9 +1,0 @@
-
-show: [summary, languages, contributions, streaks]
-
-look:
-  style: classic
-  color: github
-  animations: true
-  background: none
-  border: false
