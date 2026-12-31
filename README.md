@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/185954832?v=4" width="110" alt="Kaguya" />
 
-<img src="./assets/hero.svg" width="100%" alt="Kaguya, @atharvasr, India. First-Year B.Tech CSE Student. C, C++ and DSA. Building practical software and web apps." />
+<img src="./assets/hero.svg" width="100%" alt="Atharva, @atharvasr, . First-Year B.Tech CSE Student. C, C++ and DSA. Building practical software and web apps." />
 
 <p>
   <a href="https://github.com/atharvasr"><img src="https://img.shields.io/badge/GitHub-006d32?style=flat-square" height="28" alt="GitHub" /></a>
