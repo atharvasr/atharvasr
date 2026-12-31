@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 12" width="840" height="12" role="img" aria-label="divider">
-<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#8b949e}.g{animation:m 5s ease-in-out infinite}@keyframes m{from{transform:translateX(-160px)}to{transform:translateX(840px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="g"><stop stop-color="#26a641" stop-opacity="0"/><stop offset=".7" stop-color="#26a641"/><stop offset="1" stop-color="#39d353"/></linearGradient></defs><rect y="5.5" width="840" height="1" fill="#30363d"/><rect class="g" y="5" width="160" height="2" fill="url(#g)"/>
-</svg>
