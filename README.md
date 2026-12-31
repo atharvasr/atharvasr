@@ -1,12 +1,4 @@
-<h1 align="center">Atharva · アタルヴァ</h1>
-
-<p align="center">
-  <code>first-year B.Tech CSE student</code><br>
-  <code>dsa / systems / software</code><br><br>
-  <sub>learn slowly. debug with evidence.</sub>
-</p>
-
----
+<img src="assets/hero.svg" width="100%" alt="Atharva, first-year B.Tech CSE student">
 
 ## 私 · about
 
@@ -19,13 +11,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/atharvasr/Harmonia">Harmonia</a></h3>
-<p>Offline high-resolution Linux music player with broad audio format, metadata, library, playlist, queue, and artwork support.</p>
+<h3><a href="https://github.com/atharvasr/Harmonia">音 Harmonia</a></h3>
+<p>Offline high-resolution Linux music player.</p>
 <sub><code>Shell</code></sub>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/atharvasr/NFC-Based-Student-Attendance-System-Prototype-Pilot-">NFC Attendance</a></h3>
-<p>NFC-Based Student Attendance System with integration of NuRE campus soon</p>
+<h3><a href="https://github.com/atharvasr/NFC-Based-Student-Attendance-System-Prototype-Pilot-">札 NFC Attendance</a></h3>
+<p>NFC-based student attendance system.</p>
 <sub><code>Prototype / pilot</code></sub>
 </td>
 </tr>
@@ -34,8 +26,7 @@
 ## 道 · tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,go,bash&theme=dark" alt="C, C++, Python, Rust, Go, Shell"><br><br>
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions,vscode&theme=dark" alt="Linux, Docker, Git, GitHub Actions, VS Code">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,go,bash,linux,docker,git,githubactions,vscode&theme=dark&perline=6" alt="C, C++, Python, Rust, Go, Shell, Linux, Docker, Git, GitHub Actions, VS Code">
 </p>
 
 ## 記 · activity
@@ -45,8 +36,7 @@
 ## 縁 · connect
 
 <p align="center">
-  <a href="https://github.com/atharvasr"><img src="https://img.shields.io/badge/GitHub-141416?style=for-the-badge" alt="GitHub"></a>
-  <a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-141416?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="YOUR-LEETCODE-URL"><img src="https://img.shields.io/badge/LeetCode-141416?style=for-the-badge" alt="LeetCode"></a>
-  <a href="YOUR-SPOTIFY-URL"><img src="https://img.shields.io/badge/Spotify-141416?style=for-the-badge" alt="Spotify"></a>
+  <a href="YOUR-LINKEDIN-URL">LinkedIn</a> ·
+  <a href="YOUR-LEETCODE-URL">LeetCode</a> ·
+  <a href="YOUR-SPOTIFY-URL">Spotify</a>
 </p>
